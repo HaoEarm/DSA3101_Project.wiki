@@ -12,12 +12,14 @@ The first algorithm, which is a rules or lexicon based approach. Rules are first
 The second algorithm, which is an automated or machine-learning focused approach, relies on machine learning to understand sentiment of text data. This approach is often represented as a classification problem in machine learning, where a text is processed into a model, and a category is returned (e.g. positive, neutral, negative).
 
 ![How Does Sentiment Analysis Work](https://monkeylearn.com/static/30607381159c995d7e967c1f0530e50f/95a1e/how-does-sentiment-analysis-work%402x.webp)
+(Image Credits: Monkey Learn)
 
 A model is first given the known categories/tags of the training datasets. In the training process, the feature extractor will extract out features from the text data, transforming them into feature vectors. These vectors are then fed into the model to create a machine learning model. Methods used in this feature extraction include bag-of-words, representing texts by counting the frequency of the words that appear in them regardless of when they appeared. N-grams, where n is the number of words to be included in a given window that moves from start to end of the texts. (E.g. 2-gram or bigram has 2 words in the window, which then moves from start to end of a sentence one word at a time).
 
 Afterwards, in the prediction process, text data that model has not been trained on before will undergo the same process, but now the model does not know the true categories of the text data, and will have to give predictions that will be assessed for accuracy in the end. 
 
 ![Bayes' Theorem](https://cdn1.byjus.com/wp-content/uploads/2020/10/Bayes-Theorem.png)
+(Image Credits: Byjus)
 
 Another algorithm used is the Naive Baynes method, borrowing the concept of conditional probability from statistics, which is the probability that event A occurs when event B occurs. It calculates the probability of which category the text belongs to, and returns the one with the highest probability.
 
