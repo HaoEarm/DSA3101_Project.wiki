@@ -28,7 +28,7 @@ Algorithms used in sentiment analysis are not limited to these common few, and i
 
 # 4. Real life Case Studies of SA
 ## 4.2 Case Study: 
-Sentiment Analysis at Yellow.ai
+## Sentiment Analysis at Yellow.ai
  
 Yellow.ai harnesses the power of sentiment analysis to improve their customer experience. The platform uses natural language processing (NLP) technologies to analyse customer interactions across various channels such as chatbots, emails, and social media. By interpreting the emotions and sentiments expressed in these interactions, Yellow.ai provides businesses with insights to enhance customer engagement strategies. Its application on sentiment analysis in Yellow.ai involves several key functionalities:
 
