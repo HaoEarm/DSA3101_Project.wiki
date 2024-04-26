@@ -1,5 +1,18 @@
 # 1. Overview of Sentiment Analysis
 
+## 1.1 Relevance to Banking Industry
+Sentiment analysis is a branch of natural language processing (NLP) that involves analyzing text data to determine the sentiment expressed within it. In the banking industry, sentiment analysis plays a critical role in understanding customer feedback, opinions, and emotions towards banking products, services, and overall customer experience. Its relevance are listed, not to exhaustion, below:
+
+Customer Feedback Analysis: Banks can use sentiment analysis to analyze customer reviews, comments, and social media posts to gauge customer satisfaction, identify strengths, weaknesses, and improve services. Positive and negative sentiments can indicate the bank’s strengths and weaknesses respectively.
+Brand Reputation Management: Sentiment analysis helps banks monitor their brand reputation by tracking online conversations and sentiment trends. They can address negative sentiments promptly, mitigate reputation risks, and enhance brand perception.
+Product and Service Improvement: Banks can identify common complaints, pain points, and preferences. This data guides them in improving existing products/services, launching new offerings, and tailoring solutions to meet customer needs.
+Risk Management: Sentiment analysis can be applied in risk management to assess public sentiment towards financial markets, economic indicators, and regulatory changes. Banks can anticipate market reactions, identify potential risks, and make informed decisions.
+Customer Experience Enhancement: Banks can personalize interactions, offer relevant solutions, and deliver superior customer experiences. Positive sentiment can lead to increased loyalty, retention, and positive word-of-mouth recommendations.
+Compliance Monitoring: Sentiment analysis can aid banks in monitoring compliance-related discussions, detecting potential compliance breaches, and addressing regulatory concerns proactively.
+
+Overall, sentiment analysis enables banks to gain valuable insights into customer sentiments, market trends, and brand perception, empowering them to make data-driven decisions, enhance customer relationships, and stay competitive in the financial industry.
+
+
 # 2. Common Sentiment Analysis Practices
 ## 2.1 SA Tasks
 The most common sentiment analysis task is to classify text based on polarity, from positive,neutral, to negative. This is often represented by a numeric scale (e.g. -1 to 1) or other predefined numeric scale that can express positive and negative numbers. A more advanced version of this task would be to go beyond just polarity, and move onto classifying emotions from a text (e.g. happy, angry, sad). One possible downside of classifying emotions, would be that this is a more subjective scale and is more sensitive based on the text’s original context. It will be important to acknowledge these downsides before using sentiment analysis on such texts. (E.g. This product is bad! v.s. This product is bad ass!)
