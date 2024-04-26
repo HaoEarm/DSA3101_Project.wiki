@@ -42,6 +42,94 @@ Another algorithm used is the Naive Baynes method, borrowing the concept of cond
 
 Algorithms used in sentiment analysis are not limited to these common few, and it is also possible to combine these different algorithms to create a hybrid approach to utilise the benefits of these different approaches.
 
+# 3. Tutorials
+## 3.1 Pre-processing Customer Feedback/Review Data
+There are various pre-processing techniques employed to prep customer feedback and review data for prediction. Multiple techniques will be used on the same text to pre-process the data. 
+
+1) **Converting words to lowercase**:
+   This ensures uniformity and makes sure the same words regardless of their case are interpreted the same by the model. For example, ‘Happy’ would be interpreted the same way as ‘happy’. This can be achieved using built in string methods such as `str.lower()`.
+
+2) **Remove stopwords**:
+   Another technique would be to remove stopwords. Stopwords are words which do not help in predicting the sentiments. These include words like ‘the’, ‘a’, ‘is’ and ‘there’ etc. The benefits of this process include increased computational efficiency as the model has fewer tokens and an increased focus on relevant information. To achieve this the NTLK library provides a list of stopwords for multiple languages to be reduced. SpaCy is another library that offers built-in support for removing stopwords. 
+
+3) **Stemming and Lemmatization**:
+   This technique involves finding the base form of the word. This means words like ‘walked’, ‘walking’, ‘walks’ will be reduced to ‘walk’. This can be done through the use of vocabulary and analysing word structure and grammar relations. This can be achieved through NTLK and SpaCy which offer stemmers and lemmatizers. 
+
+4) **Handling emojis**:
+   Customer review data may contain many emojis which the model cannot interpret. Emojis are useful in determining the sentiment of a given review. This technique involves converting emojis to the emotion they represent. To achieve this, we can use the emoji library in python which replaces emojis with text. 
+
+5) **Part-of-Speech Tagging**:
+   This helps to categorise each word into a part of speech (noun, verb, adjective etc). This is helpful for context analysis. This can be done through NTLK and SpaCy which offers part-of-speech tagging as part of the pipeline. 
+
+6) **Tokenization**:
+   Tokenization involves dividing the text into words, parts of words and punctuation. This is one of the most essential techniques as it allows the model to understand the context of words and phrases within a sentence. This can be done through NTLK nas SpaCy which offers tokenization services. Furthermore, pre trained models from sites like huggingface, come with their own tokenizers.  
+
+## 3.2 Training SA Models
+1) **Training a lexicon/rule-based model**
+
+   1.1 **Data Gathering:** 
+     Collect a dataset of text samples that are labelled with sentiment labels (positive, negative, neutral). This dataset can be obtained from various sources such as customer reviews, social media posts, or existing sentiment analysis datasets.
+
+   1.2 **Data Preprocessing:** 
+     Preprocess the text data by using the pre-processing techniques stated above.
+
+   1.3 **Lexicon Construction:** 
+     Build a lexicon or dictionary of sentiment words, where each word is labelled as positive, negative, or neutral. This can be done manually by annotating words with their sentiment polarity or by using existing sentiment lexicons such as the AFINN lexicon or the NRC Emotion Lexicon.
+
+   1.4 **Rule Definition:** 
+     Define rules or patterns to handle certain linguistic expressions or contexts that indicate sentiment. These rules can capture specific linguistic features or expressions that may not be captured by the lexicon alone.
+
+   1.5 **Scoring Algorithm:** 
+     Develop an algorithm to score text samples based on the lexicons and rules defined. A common scoring formula is `(number of positive words - number of negative words) / total number of words`. This formula yields a sentiment score that can be used to classify the text as positive, negative, or neutral.
+
+   1.6 **Model Evaluation:** 
+     Evaluate the performance of the model using metrics such as accuracy, F1 score, precision, and recall. These metrics provide insights into the model's effectiveness in correctly predicting sentiment labels.
+
+   1.7 **Model Refinement:** 
+     Refine the model by adding additional rules and lexicons to handle ambiguous cases, such as sarcasm or negation. Continuously test and iterate on the model to improve its performance on unseen or new data.
+
+   1.8 **Testing on Unseen Data:** 
+     Test the model on unseen or new data to assess its generalisation ability. This step helps validate the model's effectiveness in real-world scenarios beyond the training dataset.
+
+2) **Training a machine learning model**
+
+   2.1 **Data Gathering:** 
+     Collect a dataset of text samples that are labelled with sentiment labels (positive, negative, neutral). This dataset can be obtained from various sources such as customer reviews, social media posts, or existing sentiment analysis datasets.
+
+   2.2 **Data Preprocessing:** 
+     Preprocess the text data by using the pre-processing techniques stated above.
+
+   2.3 **Feature Extraction:** 
+   Encode the pre-processed texts into numerical vectors. Common techniques for feature extraction include:
+   - Bag of Words: Represent each document as a vector of word counts.
+   - Word Embeddings: Represent words as dense vectors in a continuous vector space.
+   - TF-IDF (Term Frequency-Inverse Document Frequency): Weighs the importance of words in a document relative to a collection of documents.
+
+
+   2.4 **Model Selection:** 
+     Choose a machine learning model for sentiment analysis. Common models include:
+     - Logistic Regression
+     - Naive Bayes
+     - Support Vector Machines
+     - Decision Trees
+     - Random Forests
+     - Gradient Boosting Machines
+     - Neural Networks
+
+   2.5 **Dataset Splitting:** 
+     Split the dataset into training and testing subsets. The training set is used to train the model, while the testing set is used to evaluate its performance.
+
+   2.6 **Model Training:** 
+     Train the selected model using the training dataset. The model learns patterns and relationships between the features and sentiment labels during the training process.
+
+   2.7 **Model Evaluation:** 
+     Evaluate the performance of the trained model using metrics such as accuracy, F1-score, precision, and recall. These metrics provide insights into the model's effectiveness in correctly predicting sentiment labels.
+
+   2.8 **Hyperparameter Tuning:** 
+     Optimise the model's hyperparameters to improve its performance. Techniques like grid search can be employed to find the best combination of hyperparameters.
+
+   2.9 **Model Monitoring and Maintenance:** 
+     Monitor the model's performance over time and periodically retrain or update it with new data to ensure its effectiveness and relevance. This is particularly important in sentiment analysis, as the sentiment of the product or service may change over time due to new reviews and feedback.
 
 # 4. Real life Case Studies of SA
 ## 4.2 Case Study: 
